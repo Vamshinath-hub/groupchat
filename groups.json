@@ -1,0 +1,46 @@
+{
+    "cse": {
+        "owner": "sai",
+        "members": [
+            "sai",
+            "vamshi",
+            "saketh"
+        ],
+        "history": [
+            "\n[cse] [sai]: hi everyone",
+            "\n[cse] [saketh]: hello",
+            "\n[cse] [vamshi]: hey hi",
+            "\n[cse] [sai]: are u free today",
+            "\n[cse] [vamshi]: yes iam free",
+            "\n[cse] [vamshi]: test message",
+            "\n[cse] [vamshi]: yeah done"
+        ]
+    },
+    "kings": {
+        "owner": "ram",
+        "members": [
+            "ram",
+            "vamshi",
+            "tejo"
+        ],
+        "history": [
+            "\n[kings] [vamshi]: good afternoon",
+            "\n[kings] [tejo]: hi,how are u",
+            "\n[kings] [ram]: fine what about u",
+            "\n[kings] [tejo]: iam good",
+            "\n[kings] [vamshi]: iam great",
+            "\n[kings] [ram]: cool",
+            "\n[kings] [tejo]: how is your health",
+            "\n[kings] [ram]: good",
+            "\n[kings] [vamshi]: when you came from hospital",
+            "\n[kings] [tejo]: last night"
+        ]
+    },
+    "lions": {
+        "owner": "shiva",
+        "members": [
+            "shiva"
+        ],
+        "history": []
+    }
+}
